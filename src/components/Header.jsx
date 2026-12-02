@@ -6,6 +6,7 @@ const navigation = [
   { href: '#trabalhos', label: 'Trabalhos' },
   { href: '#sobre', label: 'Sobre' },
   { href: '#tecnologias', label: 'Tecnologias' },
+  { href: '#cursos', label: 'Cursos' },
   { href: '#contribuicoes', label: 'Contribuições' },
   { href: '#contato', label: 'Contato' },
 ];

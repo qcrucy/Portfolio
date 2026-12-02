@@ -3,6 +3,7 @@ import Header from './components/Header.jsx';
 import Hero from './components/Hero.jsx';
 import About from './components/About.jsx';
 import Skills from './components/Skills.jsx';
+import Courses from './components/Courses.jsx';
 import WorkGallery from './components/WorkGallery.jsx';
 import Contributions from './components/Contributions.jsx';
 import Contact from './components/Contact.jsx';
@@ -45,6 +46,7 @@ export default function App() {
         <WorkGallery />
         <About />
         <Skills />
+        <Courses />
         <Contributions />
         <Contact />
       </main>

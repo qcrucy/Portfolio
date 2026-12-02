@@ -204,6 +204,22 @@ button { -webkit-tap-highlight-color: transparent; }
 .skill-tags strong { font-size: 12px; }
 .skill-tags span { color: #747686; font-size: 9px; line-height: 1.35; }
 
+.courses-section::before { background: var(--paper-bright); }
+.course-card { position: relative; display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 28px; align-items: center; margin: 43px 0 0 250px; padding: clamp(22px, 3.2vw, 34px); border: 1.5px solid var(--ink); border-radius: 20px 25px 19px 23px; background: #e6eddb; box-shadow: 6px 7px 0 rgba(45,49,68,.12); transform: rotate(-.35deg); transition: transform 220ms cubic-bezier(.2,1.2,.3,1), box-shadow 220ms ease; }
+.course-card:hover { box-shadow: 9px 11px 0 rgba(56,88,181,.14); transform: translateY(-4px) rotate(0); }
+.course-brand { display: grid; min-height: 140px; place-items: center; padding: 18px; border: 1px solid rgba(45,49,68,.12); border-radius: 16px; background: var(--paper-bright); }
+.course-brand img { display: block; width: min(100%, 118px); max-height: 118px; object-fit: contain; }
+.course-copy { min-width: 0; }
+.course-kicker { margin: 0 0 8px; color: var(--blue); font-size: 11px; font-weight: 900; letter-spacing: .1em; text-transform: uppercase; }
+.course-copy h3 { margin: 0; font: 800 clamp(24px, 3vw, 34px)/1.1 'Comic Sans MS', 'Trebuchet MS', sans-serif; letter-spacing: -.04em; }
+.course-description { max-width: 52ch; margin: 10px 0 0; color: #55596a; font-size: 13px; line-height: 1.65; }
+.course-topics { display: flex; flex-wrap: wrap; gap: 8px; margin: 17px 0 0; padding: 0; list-style: none; }
+.course-topics li { padding: 7px 10px; border: 1px solid rgba(45,49,68,.2); border-radius: 999px; background: var(--paper-bright); color: var(--ink); font-size: 10px; font-weight: 800; }
+.course-link { display: inline-flex; align-items: center; gap: 9px; margin-top: 18px; color: var(--blue); font-size: 12px; font-weight: 900; text-decoration: underline wavy var(--coral); text-underline-offset: 4px; }
+.course-link span { transition: transform 180ms ease; }
+.course-link:hover span { transform: translate(2px,-2px); }
+.course-sticker { position: absolute; top: -17px; right: 22px; display: grid; width: 49px; height: 49px; place-items: center; border: 1.5px solid var(--ink); border-radius: 50%; background: var(--butter); box-shadow: 2px 3px 0 rgba(45,49,68,.2); font: 800 13px 'Comic Sans MS', 'Trebuchet MS', sans-serif; transform: rotate(9deg); }
+
 .contribution-section::before { background: var(--paper); }
 .ldr-feature { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(260px, .85fr); gap: clamp(24px, 4vw, 48px); align-items: center; margin: 43px 0 0 250px; padding: clamp(20px, 3.4vw, 35px); border: 1.5px solid var(--ink); border-radius: 20px 26px 20px 23px; background: #f0dfaa; box-shadow: 6px 7px 0 rgba(45,49,68,.13); }
 .ldr-photo-wall { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: center; min-width: 0; }
@@ -254,7 +270,7 @@ button { -webkit-tap-highlight-color: transparent; }
   .primary-navigation a { font-size: 11px; }
   .hero { grid-template-columns: minmax(0,1fr) minmax(300px,.9fr); gap: 40px; }
   .section-heading { grid-template-columns: minmax(145px,.36fr) minmax(0,1fr); gap: 30px; }
-  .work-grid, .about-content, .skills-grid, .ldr-feature, .contact-list, .contact-pending { margin-left: 175px; }
+  .work-grid, .about-content, .skills-grid, .course-card, .ldr-feature, .contact-list, .contact-pending { margin-left: 175px; }
   .work-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
   .work-card-1 { grid-column: span 2; }
   .work-card-2, .work-card-3, .work-card-4 { grid-column: span 2; }
@@ -282,7 +298,7 @@ button { -webkit-tap-highlight-color: transparent; }
   .section-index { margin-top: 0; margin-bottom: 13px; }
   .section-heading h2 { font-size: clamp(35px, 9vw, 48px); }
   .section-heading-copy > p { margin-top: 9px; font-size: 14px; }
-  .work-grid, .about-content, .skills-grid, .ldr-feature, .contact-list, .contact-pending { margin-left: 0; }
+  .work-grid, .about-content, .skills-grid, .course-card, .ldr-feature, .contact-list, .contact-pending { margin-left: 0; }
   .work-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; margin-top: 30px; }
   .work-card, .work-card-1, .work-card-2, .work-card-3, .work-card-4 { grid-column: span 1; transform: none; }
   .work-card-copy strong { font-size: 17px; }
@@ -293,6 +309,10 @@ button { -webkit-tap-highlight-color: transparent; }
   .skill-group-1, .skill-group-2 { transform: none; }
   .skill-group { padding: 21px 19px; }
   .skill-group h3 { font-size: 27px; }
+  .course-card { grid-template-columns: 1fr; gap: 19px; margin-top: 30px; padding: 20px; }
+  .course-brand { min-height: 112px; }
+  .course-brand img { max-height: 88px; }
+  .course-copy h3 { font-size: 27px; }
   .ldr-feature { grid-template-columns: 1fr; gap: 24px; margin-top: 30px; padding: 18px; }
   .ldr-photo-wall { gap: 11px; }
   .ldr-photo { aspect-ratio: 1.15; border-width: 4px; }
