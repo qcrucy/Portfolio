@@ -10,7 +10,7 @@ export default function Courses() {
       <SectionHeading
         label="Aprendizado"
         title="Cursos que fiz"
-        description="Formações que fazem parte da minha trajetória como desenvolvedor."
+        description="Minhas formações."
         headingId="courses-title"
       />
 
@@ -21,7 +21,7 @@ export default function Courses() {
         <div className="course-copy">
           <p className="course-kicker">Digital College</p>
           <h3>Desenvolvimento Full Stack</h3>
-          <p className="course-description">Curso com conteúdos de desenvolvimento web no front-end e no back-end.</p>
+          <p className="course-description">Curso com conteúdos de desenvolvimento web fullstack.</p>
           <ul className="course-topics" aria-label="Conteúdos estudados">
             {topics.map((topic) => <li key={topic}>{topic}</li>)}
           </ul>
