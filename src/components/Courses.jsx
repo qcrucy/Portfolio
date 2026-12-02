@@ -2,7 +2,7 @@ import SectionHeading from './SectionHeading.jsx';
 
 const base = import.meta.env.BASE_URL;
 
-const topics = ['JavaScript', 'HTML', 'CSS', 'React', 'Git', 'GitHub', 'Node.js'];
+const topics = ['JavaScript', 'HTML', 'CSS', 'React', 'Git', 'GitHub', 'Node.js', 'PostgreSQL'];
 
 export default function Courses() {
   return (
